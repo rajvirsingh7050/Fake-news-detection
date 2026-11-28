@@ -1,0 +1,10 @@
+ddgs
+joblib
+langchain-core
+langchain-groq
+pandas
+pydantic
+python-dotenv
+rich
+scikit-learn
+streamlit
